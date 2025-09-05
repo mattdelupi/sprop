@@ -16,7 +16,7 @@ Using Ansys Meshing and the Design Modeler geometry file one can generate the me
 
 ## Results
 
-![SLMACH](./docs(SLMACH.png)
+![SLMACH](./docs/SLMACH.png)
 ![SLTEMPERATURE](./docs/SLTEMPERATURE.png)
 ![SLMACHXY](./docs/SLMACHXY.png)
 ![SLHEATTRANSFXY](./docs/SLHEATTRANSFXY.png)
